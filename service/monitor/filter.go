@@ -6,7 +6,7 @@ package monitor
 import (
 	"sort"
 
-	"github.com/xmidt-org/webpa-common/v2/service"
+	"github.com/rdkcentral/webpa-common/v2/service"
 )
 
 // Filter represents a preprocessing strategy for discovered service instances

@@ -7,12 +7,12 @@ import (
 	"errors"
 
 	"github.com/go-kit/kit/sd"
-	"github.com/xmidt-org/webpa-common/v2/adapter"
-	"github.com/xmidt-org/webpa-common/v2/service"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
-	"github.com/xmidt-org/webpa-common/v2/service/consul"
-	"github.com/xmidt-org/webpa-common/v2/service/zk"
-	"github.com/xmidt-org/webpa-common/v2/xviper"
+	"github.com/rdkcentral/webpa-common/v2/adapter"
+	"github.com/rdkcentral/webpa-common/v2/service"
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
+	"github.com/rdkcentral/webpa-common/v2/service/consul"
+	"github.com/rdkcentral/webpa-common/v2/service/zk"
+	"github.com/rdkcentral/webpa-common/v2/xviper"
 	"go.uber.org/zap"
 )
 

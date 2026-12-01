@@ -11,10 +11,10 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/rdkcentral/webpa-common/v2/service/monitor"
+	"github.com/rdkcentral/webpa-common/v2/xresolver"
 	"github.com/stretchr/testify/assert"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/service/monitor"
-	"github.com/xmidt-org/webpa-common/v2/xresolver"
 )
 
 func TestConsulWatcher(t *testing.T) {

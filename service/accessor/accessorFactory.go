@@ -4,8 +4,8 @@
 package accessor
 
 import (
-	"github.com/xmidt-org/webpa-common/v2/service/multiaccessor"
-	"github.com/xmidt-org/webpa-common/v2/xhttp/gate"
+	"github.com/rdkcentral/webpa-common/v2/service/multiaccessor"
+	"github.com/rdkcentral/webpa-common/v2/xhttp/gate"
 )
 
 const DefaultVnodeCount = 211

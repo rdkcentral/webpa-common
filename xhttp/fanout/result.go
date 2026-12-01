@@ -6,7 +6,7 @@ package fanout
 import (
 	"net/http"
 
-	"github.com/xmidt-org/webpa-common/v2/tracing"
+	"github.com/rdkcentral/webpa-common/v2/tracing"
 )
 
 // Result is the result from a single fanout HTTP transaction

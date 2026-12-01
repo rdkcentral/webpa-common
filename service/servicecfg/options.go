@@ -4,10 +4,10 @@
 package servicecfg
 
 import (
-	"github.com/xmidt-org/webpa-common/v2/service"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
-	"github.com/xmidt-org/webpa-common/v2/service/consul"
-	"github.com/xmidt-org/webpa-common/v2/service/zk"
+	"github.com/rdkcentral/webpa-common/v2/service"
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
+	"github.com/rdkcentral/webpa-common/v2/service/consul"
+	"github.com/rdkcentral/webpa-common/v2/service/zk"
 )
 
 // Options contains the superset of all necessary options for initializing service discovery.

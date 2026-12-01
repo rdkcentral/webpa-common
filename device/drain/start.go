@@ -11,10 +11,10 @@ import (
 	"time"
 
 	"github.com/gorilla/schema"
+	"github.com/rdkcentral/webpa-common/v2/device/devicegate"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/webpa-common/v2/xhttp/converter"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/device/devicegate"
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
-	"github.com/xmidt-org/webpa-common/v2/xhttp/converter"
 	"go.uber.org/zap"
 )
 

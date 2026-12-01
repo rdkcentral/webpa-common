@@ -9,8 +9,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
 )
 
 func testRedirectHandlerKeyFuncError(t *testing.T) {

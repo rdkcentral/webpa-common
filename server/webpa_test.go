@@ -15,11 +15,11 @@ import (
 	"time"
 
 	"github.com/justinas/alice"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
 	"go.uber.org/zap/zapcore"
 )
 

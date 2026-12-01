@@ -11,17 +11,17 @@ import (
 	"testing"
 
 	"github.com/go-kit/kit/sd"
+	"github.com/rdkcentral/webpa-common/v2/device"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/webpa-common/v2/device"
 
 	// nolint:staticcheck
-	"github.com/xmidt-org/webpa-common/v2/service"
+	"github.com/rdkcentral/webpa-common/v2/service"
 	// nolint:staticcheck
 
-	"github.com/xmidt-org/webpa-common/v2/service/monitor"
-	"github.com/xmidt-org/webpa-common/v2/service/multiaccessor"
+	"github.com/rdkcentral/webpa-common/v2/service/monitor"
+	"github.com/rdkcentral/webpa-common/v2/service/multiaccessor"
 )
 
 func testNewServiceEndpointsHashError(t *testing.T) {

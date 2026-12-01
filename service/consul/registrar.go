@@ -11,7 +11,7 @@ import (
 	"github.com/go-kit/kit/sd"
 	gokitconsul "github.com/go-kit/kit/sd/consul"
 	"github.com/hashicorp/consul/api"
-	"github.com/xmidt-org/webpa-common/v2/adapter"
+	"github.com/rdkcentral/webpa-common/v2/adapter"
 	"go.uber.org/zap"
 )
 

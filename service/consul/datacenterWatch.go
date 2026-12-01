@@ -6,8 +6,8 @@ package consul
 import (
 	"time"
 
-	"github.com/xmidt-org/webpa-common/v2/adapter"
-	"github.com/xmidt-org/webpa-common/v2/service"
+	"github.com/rdkcentral/webpa-common/v2/adapter"
+	"github.com/rdkcentral/webpa-common/v2/service"
 	"go.uber.org/zap"
 )
 

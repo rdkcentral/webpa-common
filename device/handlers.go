@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/gorilla/mux"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
 	"github.com/xmidt-org/wrp-go/v3"
 	"go.uber.org/zap"
 )

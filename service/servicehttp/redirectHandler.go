@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"strings"
 
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
 	"github.com/xmidt-org/sallust/sallusthttp"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
 	"go.uber.org/zap"
 )
 

@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
 )
 
 // defaultTimedOut is the default http.Handler used for timeout responses

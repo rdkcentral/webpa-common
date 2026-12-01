@@ -14,12 +14,12 @@ import (
 	"github.com/go-kit/kit/metrics/discard"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/webpa-common/v2/device"
+	"github.com/rdkcentral/webpa-common/v2/device/devicegate"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/device"
-	"github.com/xmidt-org/webpa-common/v2/device/devicegate"
 
 	// nolint: staticcheck
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 )
 
 var (

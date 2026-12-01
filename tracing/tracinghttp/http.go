@@ -10,7 +10,7 @@ import (
 	"time"
 
 	gokithttp "github.com/go-kit/kit/transport/http"
-	"github.com/xmidt-org/webpa-common/v2/tracing"
+	"github.com/rdkcentral/webpa-common/v2/tracing"
 )
 
 const (

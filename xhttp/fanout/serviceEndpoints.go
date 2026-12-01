@@ -8,13 +8,13 @@ import (
 	"net/url"
 	"sync"
 
-	"github.com/xmidt-org/webpa-common/v2/device"
+	"github.com/rdkcentral/webpa-common/v2/device"
 
 	// nolint:staticcheck
-	"github.com/xmidt-org/webpa-common/v2/service/monitor"
-	"github.com/xmidt-org/webpa-common/v2/service/multiaccessor"
-	"github.com/xmidt-org/webpa-common/v2/service/servicehttp"
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/webpa-common/v2/service/monitor"
+	"github.com/rdkcentral/webpa-common/v2/service/multiaccessor"
+	"github.com/rdkcentral/webpa-common/v2/service/servicehttp"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
 )
 
 // ServiceEndpoints is an Endpoints implementation that is driven by service discovery.
