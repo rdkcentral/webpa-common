@@ -7,7 +7,7 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/xmidt-org/webpa-common/v2/convey"
+	"github.com/rdkcentral/webpa-common/v2/convey"
 )
 
 // DefaultHeaderName is the HTTP header assumed to contain Convey data when no header is supplied

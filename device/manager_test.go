@@ -17,8 +17,8 @@ import (
 	"github.com/go-kit/kit/metrics"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/webpa-common/v2/convey"
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/convey"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 
 	"github.com/justinas/alice"
 	"github.com/stretchr/testify/assert"

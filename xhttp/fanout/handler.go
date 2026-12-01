@@ -13,8 +13,8 @@ import (
 
 	gokithttp "github.com/go-kit/kit/transport/http"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/tracing"
-	"github.com/xmidt-org/webpa-common/v2/tracing/tracinghttp"
+	"github.com/rdkcentral/webpa-common/v2/tracing"
+	"github.com/rdkcentral/webpa-common/v2/tracing/tracinghttp"
 	"go.uber.org/zap"
 )
 

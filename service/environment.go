@@ -9,8 +9,8 @@ import (
 	"sync"
 
 	"github.com/go-kit/kit/sd"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 )
 
 var (

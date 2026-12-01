@@ -13,8 +13,8 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/device"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
+	"github.com/rdkcentral/webpa-common/v2/device"
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
 )
 
 func testNewHashFilterNoAccessor(t *testing.T) {

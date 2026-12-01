@@ -6,11 +6,11 @@ package conveymetric
 import (
 	"testing"
 
-	"github.com/xmidt-org/webpa-common/v2/convey"
+	"github.com/rdkcentral/webpa-common/v2/convey"
 	// nolint:staticcheck
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 	// nolint:staticcheck
-	"github.com/xmidt-org/webpa-common/v2/xmetrics/xmetricstest"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics/xmetricstest"
 
 	"github.com/stretchr/testify/assert"
 )

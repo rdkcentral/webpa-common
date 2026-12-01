@@ -1,13 +1,15 @@
 # webpa-common
 
-[![Build Status](https://github.com/xmidt-org/webpa-common/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/webpa-common/actions/workflows/ci.yml)
-[![Dependency Updateer](https://github.com/xmidt-org/webpa-common/actions/workflows/updater.yml/badge.svg)](https://github.com/xmidt-org/webpa-common/actions/workflows/updater.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/webpa-common/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/webpa-common?branch=main)
-[![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/webpa-common)](https://goreportcard.com/report/github.com/xmidt-org/webpa-common)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=xmidt-org_webpa-common&metric=alert_status)](https://sonarcloud.io/dashboard?id=xmidt-org_webpa-common)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/webpa-common/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/webpa-common.svg)](CHANGELOG.md)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/webpa-common)](https://pkg.go.dev/github.com/xmidt-org/webpa-common)
+[![Build Status](https://github.com/rdkcentral/webpa-common/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/webpa-common/actions/workflows/ci.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/rdkcentral/webpa-common)](https://goreportcard.com/report/github.com/rdkcentral/webpa-common)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/webpa-common/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/webpa-common.svg)](https://github.com/rdkcentral/webpa-common/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/webpa-common)](https://pkg.go.dev/github.com/rdkcentral/webpa-common)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/webpa-common](https://github.com/xmidt-org/webpa-common).
+> The Go module path is now `github.com/rdkcentral/webpa-common`. To migrate, change
+> imports of `github.com/xmidt-org/webpa-common` to `github.com/rdkcentral/webpa-common`.
 
 ## Table of Contents
 

@@ -6,7 +6,7 @@ package accessor
 import (
 	"errors"
 
-	"github.com/xmidt-org/webpa-common/v2/xhttp/gate"
+	"github.com/rdkcentral/webpa-common/v2/xhttp/gate"
 )
 
 var errGateClosed = errors.New("gate is closed")

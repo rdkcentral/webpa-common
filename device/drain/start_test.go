@@ -13,7 +13,7 @@ import (
 	"time"
 
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/device/devicegate"
+	"github.com/rdkcentral/webpa-common/v2/device/devicegate"
 
 	"github.com/stretchr/testify/assert"
 )

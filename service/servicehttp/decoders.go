@@ -10,8 +10,8 @@ import (
 
 	gokithttp "github.com/go-kit/kit/transport/http"
 	"github.com/gorilla/mux"
-	"github.com/xmidt-org/webpa-common/v2/service"
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/webpa-common/v2/service"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
 )
 
 // KeyFromHeader produces a go-kit decoder which expects an HTTP header to contain the service key.

@@ -8,7 +8,7 @@ import (
 	"github.com/go-kit/kit/metrics/provider"
 
 	// nolint:staticcheck
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 )
 
 const (

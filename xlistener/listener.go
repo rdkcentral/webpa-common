@@ -15,7 +15,7 @@ import (
 	"github.com/xmidt-org/sallust"
 
 	// nolint: staticcheck
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 	"go.uber.org/zap"
 )
 

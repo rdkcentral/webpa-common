@@ -9,7 +9,7 @@ import (
 
 	"github.com/gorilla/websocket"
 	// nolint:staticcheck
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 )
 
 // Reader represents the read behavior of a device connection

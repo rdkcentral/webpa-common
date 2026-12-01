@@ -14,14 +14,14 @@ import (
 	"sync"
 	"time"
 
-	"github.com/xmidt-org/webpa-common/v2/convey"
-	"github.com/xmidt-org/webpa-common/v2/convey/conveymetric"
+	"github.com/rdkcentral/webpa-common/v2/convey"
+	"github.com/rdkcentral/webpa-common/v2/convey/conveymetric"
 	"go.uber.org/zap"
 	"golang.org/x/exp/maps"
 
 	"github.com/gorilla/websocket"
-	"github.com/xmidt-org/webpa-common/v2/convey/conveyhttp"
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/webpa-common/v2/convey/conveyhttp"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
 	"github.com/xmidt-org/wrp-go/v3"
 )
 

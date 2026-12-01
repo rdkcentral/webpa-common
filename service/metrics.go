@@ -4,7 +4,7 @@
 package service
 
 import (
-	"github.com/xmidt-org/webpa-common/v2/xmetrics"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 )
 
 const (

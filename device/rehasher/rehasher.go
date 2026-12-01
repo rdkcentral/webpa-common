@@ -12,13 +12,13 @@ import (
 
 	"github.com/xmidt-org/sallust"
 	// nolint: staticcheck
-	"github.com/xmidt-org/webpa-common/v2/device"
+	"github.com/rdkcentral/webpa-common/v2/device"
 	// nolint: staticcheck
-	"github.com/xmidt-org/webpa-common/v2/service"
+	"github.com/rdkcentral/webpa-common/v2/service"
 	// nolint: staticcheck
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
 	// nolint: staticcheck
-	"github.com/xmidt-org/webpa-common/v2/service/monitor"
+	"github.com/rdkcentral/webpa-common/v2/service/monitor"
 )
 
 const (

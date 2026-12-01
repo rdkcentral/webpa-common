@@ -8,7 +8,7 @@ import (
 	"strconv"
 
 	"github.com/xmidt-org/sallust/sallusthttp"
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
 	"go.uber.org/zap"
 )
 

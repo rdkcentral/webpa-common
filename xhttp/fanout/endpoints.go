@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"net/url"
 
-	"github.com/xmidt-org/webpa-common/v2/xhttp"
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
 )
 
 var (

@@ -7,9 +7,9 @@ import (
 	"net/http"
 
 	"github.com/xmidt-org/sallust/sallusthttp"
-	"github.com/xmidt-org/webpa-common/v2/device"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
-	"github.com/xmidt-org/webpa-common/v2/xhttp/xfilter"
+	"github.com/rdkcentral/webpa-common/v2/device"
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
+	"github.com/rdkcentral/webpa-common/v2/xhttp/xfilter"
 	"go.uber.org/zap"
 )
 

@@ -10,7 +10,7 @@ import (
 	"github.com/go-kit/kit/sd"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
 )
 
 func TestMockRegistrar(t *testing.T) {

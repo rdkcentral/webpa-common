@@ -5,7 +5,7 @@ package devicehealth
 
 import (
 	"github.com/stretchr/testify/mock"
-	"github.com/xmidt-org/webpa-common/v2/health"
+	"github.com/rdkcentral/webpa-common/v2/health"
 )
 
 type mockDispatcher struct {

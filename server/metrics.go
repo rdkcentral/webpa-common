@@ -3,7 +3,7 @@
 
 package server
 
-import "github.com/xmidt-org/webpa-common/v2/xmetrics"
+import "github.com/rdkcentral/webpa-common/v2/xmetrics"
 
 const (
 	APIRequestsTotal         = "api_requests_total"

@@ -7,7 +7,7 @@ import (
 	"context"
 
 	"github.com/go-kit/kit/endpoint"
-	"github.com/xmidt-org/webpa-common/v2/service/accessor"
+	"github.com/rdkcentral/webpa-common/v2/service/accessor"
 )
 
 // Key represents a service key.

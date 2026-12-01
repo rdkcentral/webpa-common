@@ -13,8 +13,8 @@ import (
 	"time"
 
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/webpa-common/v2/convey"
-	"github.com/xmidt-org/webpa-common/v2/convey/conveymetric"
+	"github.com/rdkcentral/webpa-common/v2/convey"
+	"github.com/rdkcentral/webpa-common/v2/convey/conveymetric"
 	"go.uber.org/zap"
 )
 
