@@ -11,4 +11,4 @@ ignore:
   - "vendor"
 
 fixes:
-  - "github.com/xmidt-org/webpa-common/::"
+  - "github.com/rdkcentral/webpa-common/::"

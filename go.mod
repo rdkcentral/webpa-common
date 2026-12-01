@@ -1,4 +1,4 @@
-module github.com/xmidt-org/webpa-common/v2
+module github.com/rdkcentral/webpa-common/v2
 
 go 1.26.10
 
