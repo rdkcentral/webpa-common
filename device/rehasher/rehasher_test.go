@@ -8,15 +8,15 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/mock"
-	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/sallust"
 	"github.com/rdkcentral/webpa-common/v2/device"
 	"github.com/rdkcentral/webpa-common/v2/service"
 	"github.com/rdkcentral/webpa-common/v2/service/accessor"
 	"github.com/rdkcentral/webpa-common/v2/service/monitor"
 	"github.com/rdkcentral/webpa-common/v2/xmetrics/xmetricstest"
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/mock"
+	"github.com/stretchr/testify/require"
+	"github.com/xmidt-org/sallust"
 )
 
 func testNewNilConnector(t *testing.T) {

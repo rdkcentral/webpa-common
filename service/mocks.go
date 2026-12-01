@@ -5,8 +5,8 @@ package service
 
 import (
 	"github.com/go-kit/kit/sd"
-	"github.com/stretchr/testify/mock"
 	"github.com/rdkcentral/webpa-common/v2/service/accessor"
+	"github.com/stretchr/testify/mock"
 )
 
 // MockRegistrar is a stretchr/testify mocked sd.Registrar

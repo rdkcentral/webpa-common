@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/rdkcentral/webpa-common/v2/device/devicegate"
+	"github.com/stretchr/testify/assert"
 )
 
 func testStatus(t *testing.T, active bool, j Job, p Progress, expectedJSON string) {

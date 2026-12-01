@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/rdkcentral/webpa-common/v2/adapter"
 	"github.com/rdkcentral/webpa-common/v2/service"
+	"github.com/stretchr/testify/assert"
 	"go.uber.org/zap"
 )
 

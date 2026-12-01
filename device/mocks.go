@@ -6,8 +6,8 @@ package device
 import (
 	"net/http"
 
-	"github.com/stretchr/testify/mock"
 	"github.com/rdkcentral/webpa-common/v2/convey"
+	"github.com/stretchr/testify/mock"
 )
 
 type MockConnector struct {

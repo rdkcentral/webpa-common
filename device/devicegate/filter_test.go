@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/rdkcentral/webpa-common/v2/device"
+	"github.com/stretchr/testify/assert"
 )
 
 func TestFilterGateAllowConnection(t *testing.T) {

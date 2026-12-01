@@ -9,8 +9,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/rdkcentral/webpa-common/v2/xhttp"
+	"github.com/stretchr/testify/assert"
 )
 
 func testSetClientDefault(t *testing.T) {

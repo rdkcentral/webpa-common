@@ -6,10 +6,10 @@ package devicehealth
 import (
 	"testing"
 
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/mock"
 	"github.com/rdkcentral/webpa-common/v2/device"
 	"github.com/rdkcentral/webpa-common/v2/health"
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/mock"
 )
 
 func testListenerOnDeviceEventConnect(t *testing.T) {

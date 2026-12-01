@@ -9,9 +9,9 @@ import (
 	"net/url"
 	"regexp"
 
-	"github.com/xmidt-org/sallust"
 	"github.com/rdkcentral/webpa-common/v2/service/monitor"
 	"github.com/rdkcentral/webpa-common/v2/xresolver"
+	"github.com/xmidt-org/sallust"
 	"go.uber.org/zap"
 )
 

@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/rdkcentral/webpa-common/v2/tracing"
 	"github.com/rdkcentral/webpa-common/v2/xhttp"
+	"github.com/stretchr/testify/assert"
 )
 
 func TestHeadersForSpans(t *testing.T) {

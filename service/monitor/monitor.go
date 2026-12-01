@@ -9,8 +9,8 @@ import (
 	"sync"
 
 	"github.com/go-kit/kit/sd"
-	"github.com/xmidt-org/sallust"
 	"github.com/rdkcentral/webpa-common/v2/service"
+	"github.com/xmidt-org/sallust"
 	"go.uber.org/zap"
 )
 

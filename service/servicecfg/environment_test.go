@@ -10,14 +10,14 @@ import (
 	"time"
 
 	"github.com/hashicorp/consul/api"
-	"github.com/spf13/viper"
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/require"
 	"github.com/rdkcentral/webpa-common/v2/adapter"
 	"github.com/rdkcentral/webpa-common/v2/service"
 	"github.com/rdkcentral/webpa-common/v2/service/consul"
 	"github.com/rdkcentral/webpa-common/v2/service/zk"
 	"github.com/rdkcentral/webpa-common/v2/xviper"
+	"github.com/spf13/viper"
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/require"
 )
 
 func testNewEnvironmentEmpty(t *testing.T) {

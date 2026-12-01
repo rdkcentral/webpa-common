@@ -9,13 +9,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xmidt-org/sallust"
 	"github.com/rdkcentral/webpa-common/v2/device"
+	"github.com/xmidt-org/sallust"
 
-	"github.com/stretchr/testify/assert"
-	"github.com/stretchr/testify/require"
 	"github.com/rdkcentral/webpa-common/v2/device/devicegate"
 	"github.com/rdkcentral/webpa-common/v2/xmetrics/xmetricstest"
+	"github.com/stretchr/testify/assert"
+	"github.com/stretchr/testify/require"
 )
 
 type deviceInfo struct {

@@ -6,9 +6,9 @@ package servicecfg
 import (
 	"testing"
 
-	"github.com/stretchr/testify/assert"
 	"github.com/rdkcentral/webpa-common/v2/service"
 	"github.com/rdkcentral/webpa-common/v2/service/accessor"
+	"github.com/stretchr/testify/assert"
 )
 
 func testOptionsDefault(t *testing.T, o *Options) {

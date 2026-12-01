@@ -7,9 +7,9 @@ import (
 	"net/http"
 	"sync"
 
+	"github.com/rdkcentral/webpa-common/v2/device"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
-	"github.com/rdkcentral/webpa-common/v2/device"
 )
 
 type mockDrainer struct {

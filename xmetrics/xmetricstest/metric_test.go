@@ -7,9 +7,9 @@ import (
 	"testing"
 
 	"github.com/go-kit/kit/metrics"
+	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/rdkcentral/webpa-common/v2/xmetrics"
 )
 
 func TestNewCounter(t *testing.T) {

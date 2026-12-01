@@ -11,10 +11,10 @@ import (
 	"testing"
 
 	"github.com/go-kit/kit/sd"
+	"github.com/rdkcentral/webpa-common/v2/device"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	"github.com/rdkcentral/webpa-common/v2/device"
 
 	// nolint:staticcheck
 	"github.com/rdkcentral/webpa-common/v2/service"

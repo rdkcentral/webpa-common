@@ -8,9 +8,9 @@ import (
 	"net/http"
 	"testing"
 
+	"github.com/rdkcentral/webpa-common/v2/convey"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/rdkcentral/webpa-common/v2/convey"
 )
 
 func testHeaderTranslatorFromHeader(t *testing.T, actualHeaderName, expectedHeaderName string, actualTranslator, expectedTranslator convey.Translator) {

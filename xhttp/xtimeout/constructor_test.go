@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/webpa-common/v2/xhttp"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/rdkcentral/webpa-common/v2/xhttp"
 )
 
 func testTimeoutHandlerPanic(t *testing.T) {

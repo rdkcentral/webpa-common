@@ -12,9 +12,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/xmidt-org/sallust"
 	"github.com/rdkcentral/webpa-common/v2/convey"
 	"github.com/rdkcentral/webpa-common/v2/convey/conveymetric"
+	"github.com/xmidt-org/sallust"
 	"go.uber.org/zap"
 )
 

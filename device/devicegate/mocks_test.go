@@ -4,8 +4,8 @@
 package devicegate
 
 import (
-	"github.com/stretchr/testify/mock"
 	"github.com/rdkcentral/webpa-common/v2/device"
+	"github.com/stretchr/testify/mock"
 )
 
 type mockDeviceGate struct {
