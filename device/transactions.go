@@ -10,7 +10,7 @@ import (
 	"sync"
 
 	"github.com/rdkcentral/webpa-common/v2/xhttp"
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3"
 )
 
 // Request represents a single device Request, carrying routing information and message contents.

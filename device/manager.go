@@ -22,7 +22,7 @@ import (
 	"github.com/gorilla/websocket"
 	"github.com/rdkcentral/webpa-common/v2/convey/conveyhttp"
 	"github.com/rdkcentral/webpa-common/v2/xhttp"
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3"
 )
 
 const (

@@ -10,9 +10,9 @@ import (
 	"time"
 
 	"github.com/rdkcentral/sallust"
+	"github.com/rdkcentral/wrp-go/v3"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/wrp-go/v3"
 )
 
 func TestDevice(t *testing.T) {
