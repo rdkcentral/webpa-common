@@ -22,13 +22,13 @@ import (
 	"github.com/justinas/alice"
 	stdprometheus "github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
+	"github.com/rdkcentral/sallust"
+	"github.com/rdkcentral/sallust/sallusthttp"
 	"github.com/rdkcentral/webpa-common/v2/concurrent"
 	"github.com/rdkcentral/webpa-common/v2/health"
 	"github.com/rdkcentral/webpa-common/v2/xhttp"
 	"github.com/rdkcentral/webpa-common/v2/xlistener"
 	"github.com/rdkcentral/webpa-common/v2/xmetrics"
-	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/sallust/sallusthttp"
 	"go.uber.org/zap"
 )
 

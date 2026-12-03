@@ -12,9 +12,9 @@ import (
 	"net/url"
 
 	gokithttp "github.com/go-kit/kit/transport/http"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/webpa-common/v2/tracing"
 	"github.com/rdkcentral/webpa-common/v2/tracing/tracinghttp"
-	"github.com/xmidt-org/sallust"
 	"go.uber.org/zap"
 )
 

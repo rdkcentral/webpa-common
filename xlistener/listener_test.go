@@ -10,9 +10,9 @@ import (
 	"testing"
 
 	"github.com/go-kit/kit/metrics/generic"
+	"github.com/rdkcentral/sallust"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/sallust"
 )
 
 func testNewDefault(t *testing.T) {

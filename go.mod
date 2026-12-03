@@ -15,13 +15,13 @@ require (
 	github.com/justinas/alice v1.2.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/candlelight v0.4.4
+	github.com/rdkcentral/sallust v0.2.12
 	github.com/segmentio/ksuid v1.0.4
 	github.com/spf13/cast v1.10.0
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
 	github.com/ugorji/go/codec v1.2.14
-	github.com/xmidt-org/sallust v0.2.11
 	github.com/xmidt-org/wrp-go/v3 v3.7.0
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
 	go.uber.org/zap v1.28.0

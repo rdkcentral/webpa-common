@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	"go.uber.org/zap"
 )
 

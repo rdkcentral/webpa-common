@@ -9,11 +9,11 @@ import (
 	"time"
 
 	"github.com/go-kit/kit/sd"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/webpa-common/v2/service"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/sallust"
 )
 
 func testNewNoInstances(t *testing.T) {

@@ -10,8 +10,8 @@ import (
 	"net/url"
 	"testing"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/sallust"
 )
 
 func testLeverServeHTTPBadForm(t *testing.T) {

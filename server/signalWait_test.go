@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/sallust"
 )
 
 func testSignalWaitBasic(t *testing.T) {

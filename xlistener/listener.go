@@ -12,7 +12,7 @@ import (
 	"syscall"
 
 	"github.com/go-kit/kit/metrics/discard"
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 
 	// nolint: staticcheck
 	"github.com/rdkcentral/webpa-common/v2/xmetrics"

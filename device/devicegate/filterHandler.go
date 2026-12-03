@@ -12,8 +12,8 @@ import (
 
 	"net/http"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/webpa-common/v2/xhttp"
-	"github.com/xmidt-org/sallust"
 	"go.uber.org/zap"
 )
 

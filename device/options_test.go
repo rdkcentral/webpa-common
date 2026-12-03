@@ -9,8 +9,8 @@ import (
 
 	"github.com/go-kit/kit/metrics/provider"
 	"github.com/gorilla/websocket"
+	"github.com/rdkcentral/sallust"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/sallust"
 )
 
 func TestOptionsDefault(t *testing.T) {

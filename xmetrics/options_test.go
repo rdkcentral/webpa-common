@@ -6,8 +6,8 @@ package xmetrics
 import (
 	"testing"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/stretchr/testify/assert"
-	"github.com/xmidt-org/sallust"
 )
 
 func testOptionsDefault(o *Options, t *testing.T) {

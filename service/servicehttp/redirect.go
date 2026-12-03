@@ -9,7 +9,7 @@ import (
 	"strings"
 
 	gokithttp "github.com/go-kit/kit/transport/http"
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	"go.uber.org/zap"
 )
 

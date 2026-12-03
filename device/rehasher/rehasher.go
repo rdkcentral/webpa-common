@@ -10,7 +10,7 @@ import (
 	"github.com/go-kit/kit/metrics/provider"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	// nolint: staticcheck
 	"github.com/rdkcentral/webpa-common/v2/device"
 	// nolint: staticcheck

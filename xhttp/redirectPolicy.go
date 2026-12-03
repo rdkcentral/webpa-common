@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"net/textproto"
 
-	"github.com/xmidt-org/sallust/sallusthttp"
+	"github.com/rdkcentral/sallust/sallusthttp"
 	"go.uber.org/zap"
 )
 

@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/sallust/sallusthttp"
+	"github.com/rdkcentral/sallust"
+	"github.com/rdkcentral/sallust/sallusthttp"
 	"go.uber.org/zap"
 )
 

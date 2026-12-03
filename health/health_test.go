@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
-	"github.com/xmidt-org/sallust"
 )
 
 // setupHealth supplies a Health object with useful test configuration
