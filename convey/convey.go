@@ -10,8 +10,8 @@ import (
 	"reflect"
 	"strings"
 
+	"github.com/rdkcentral/wrp-go/v3/wrpmeta"
 	"github.com/ugorji/go/codec"
-	"github.com/xmidt-org/wrp-go/v3/wrpmeta"
 )
 
 var (

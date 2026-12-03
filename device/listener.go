@@ -4,7 +4,7 @@
 package device
 
 import (
-	"github.com/xmidt-org/wrp-go/v3"
+	"github.com/rdkcentral/wrp-go/v3"
 )
 
 // EventType is the type of device-related event

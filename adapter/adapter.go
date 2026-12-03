@@ -4,7 +4,7 @@
 package adapter
 
 import (
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	"go.uber.org/zap"
 )
 

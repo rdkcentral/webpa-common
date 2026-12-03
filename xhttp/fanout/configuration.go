@@ -9,10 +9,10 @@ import (
 
 	gokithttp "github.com/go-kit/kit/transport/http"
 	"github.com/justinas/alice"
+	"github.com/rdkcentral/candlelight"
 	"github.com/rdkcentral/webpa-common/v2/xhttp"
 	"github.com/rdkcentral/webpa-common/v2/xhttp/xcontext"
 	"github.com/rdkcentral/webpa-common/v2/xhttp/xtimeout"
-	"github.com/xmidt-org/candlelight"
 	"go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
 )
 

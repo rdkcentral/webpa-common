@@ -15,12 +15,12 @@ import (
 	"time"
 
 	gokithttp "github.com/go-kit/kit/transport/http"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/webpa-common/v2/xhttp"
 	"github.com/rdkcentral/webpa-common/v2/xhttp/xhttptest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/sallust"
 )
 
 func testHandlerBodyError(t *testing.T) {

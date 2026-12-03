@@ -7,10 +7,10 @@ import (
 	"strconv"
 	"testing"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/webpa-common/v2/xmetrics/xmetricstest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/sallust"
 )
 
 func testRegistryAdd(t *testing.T) {

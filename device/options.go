@@ -9,7 +9,7 @@ import (
 
 	"github.com/go-kit/kit/metrics/provider"
 	"github.com/gorilla/websocket"
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	"go.uber.org/zap"
 )
 

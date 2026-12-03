@@ -10,9 +10,9 @@ import (
 	"testing"
 
 	gokithttp "github.com/go-kit/kit/transport/http"
+	"github.com/rdkcentral/sallust"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/sallust"
 )
 
 func testRedirectNoRequestURI(t *testing.T, expectedRedirectCode, actualRedirectCode int) {

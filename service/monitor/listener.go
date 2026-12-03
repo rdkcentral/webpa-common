@@ -9,9 +9,9 @@ import (
 
 	"github.com/go-kit/kit/metrics/provider"
 	"github.com/go-kit/kit/sd"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/webpa-common/v2/service"
 	"github.com/rdkcentral/webpa-common/v2/service/accessor"
-	"github.com/xmidt-org/sallust"
 	"go.uber.org/zap"
 )
 

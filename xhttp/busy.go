@@ -6,7 +6,7 @@ package xhttp
 import (
 	"net/http"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	// nolint: staticcheck
 	"github.com/rdkcentral/webpa-common/v2/semaphore"
 	"go.uber.org/zap"

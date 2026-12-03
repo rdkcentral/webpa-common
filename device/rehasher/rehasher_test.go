@@ -8,6 +8,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/webpa-common/v2/device"
 	"github.com/rdkcentral/webpa-common/v2/service"
 	"github.com/rdkcentral/webpa-common/v2/service/accessor"
@@ -16,7 +17,6 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/sallust"
 )
 
 func testNewNilConnector(t *testing.T) {

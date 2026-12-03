@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/webpa-common/v2/device"
-	"github.com/xmidt-org/sallust"
 
 	"github.com/rdkcentral/webpa-common/v2/device/devicegate"
 	"github.com/rdkcentral/webpa-common/v2/xmetrics/xmetricstest"

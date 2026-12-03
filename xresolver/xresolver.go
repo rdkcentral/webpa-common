@@ -7,7 +7,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	"go.uber.org/zap"
 
 	"net"

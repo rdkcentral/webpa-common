@@ -14,15 +14,15 @@ require (
 	github.com/hashicorp/consul/api v1.35.1
 	github.com/justinas/alice v1.2.0
 	github.com/prometheus/client_golang v1.25.0
+	github.com/rdkcentral/candlelight v0.4.4
+	github.com/rdkcentral/sallust v0.2.12
+	github.com/rdkcentral/wrp-go/v3 v3.7.2
 	github.com/segmentio/ksuid v1.0.4
 	github.com/spf13/cast v1.10.0
 	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	github.com/ugorji/go/codec v1.3.2
-	github.com/xmidt-org/candlelight v0.4.2
-	github.com/xmidt-org/sallust v0.2.11
-	github.com/xmidt-org/wrp-go/v3 v3.7.0
+	github.com/ugorji/go/codec v1.2.14
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/exp v0.0.0-20260908205506-85c1c2202aba
@@ -58,11 +58,12 @@ require (
 	github.com/mattn/go-isatty v0.0.22 // indirect
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
+	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/pelletier/go-toml/v2 v2.2.4 // indirect
 	github.com/philhofer/fwd v1.2.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
-	github.com/prometheus/common v0.72.0 // indirect
-	github.com/prometheus/procfs v0.22.0 // indirect
+	github.com/prometheus/common v0.74.0 // indirect
+	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/sagikazarmark/locafero v0.11.0 // indirect
 	github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8 // indirect
 	github.com/spaolacci/murmur3 v1.1.0 // indirect
