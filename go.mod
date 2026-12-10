@@ -16,7 +16,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/candlelight v0.4.5
 	github.com/rdkcentral/sallust v0.2.12
-	github.com/rdkcentral/wrp-go/v3 v3.7.5
+	github.com/rdkcentral/wrp-go/v3 v3.7.6
 	github.com/segmentio/ksuid v1.0.4
 	github.com/spf13/cast v1.10.0
 	github.com/spf13/pflag v1.1.0
