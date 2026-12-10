@@ -192,8 +192,8 @@ github.com/prometheus/procfs v0.23.0 h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH
 github.com/prometheus/procfs v0.23.0/go.mod h1:3AVXO0FqLafyYFU/V/IQRZlC8Rgqz8Dm/x6pKLK+RIk=
 github.com/rdkcentral/candlelight v0.4.5 h1:Uy5sRBpVGo3gklVweW+759U70wIf9ndxm0t4FdNuNWg=
 github.com/rdkcentral/candlelight v0.4.5/go.mod h1:/hwj+wRN9MHSt5DP08pnTk3eWZ3SePFWwqcLV79Pb/M=
-github.com/rdkcentral/sallust v0.2.12 h1:h/zPmnozv6vEqYdiFIrjFcw9dEg9ZbKAoY8cs/GYXTU=
-github.com/rdkcentral/sallust v0.2.12/go.mod h1:wK3HUwqA+FNnkLE9nvQKBa3vjyibtIuMc6NW49fm/aw=
+github.com/rdkcentral/sallust v0.2.13 h1:5yIfavcXxbWqIQ5JaN+Is/XphDhzuJr2uj1MgVB/VIE=
+github.com/rdkcentral/sallust v0.2.13/go.mod h1:wK3HUwqA+FNnkLE9nvQKBa3vjyibtIuMc6NW49fm/aw=
 github.com/rdkcentral/wrp-go/v3 v3.7.6 h1:x/kVBqekqgnwh3eu6DbBe372jf+FDx/wAW1dPZVwA98=
 github.com/rdkcentral/wrp-go/v3 v3.7.6/go.mod h1:LHjIKaZxu1gM5gyR9UJU7EB0D79UjUIzb3GMKbyVzbQ=
 github.com/rdkcentral/wrp-go/v5 v5.4.9 h1:PMX3EwFVfB7PKubfRYRF1VUmOdFtXoZu7SwnETbm8ro=
